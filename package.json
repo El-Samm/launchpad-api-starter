@@ -1,0 +1,21 @@
+{
+  "name": "launchpad-api-starter",
+  "version": "1.0.0",
+  "description": "A small Express REST API for salon bookings. Learn routes, validation and middleware.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "main": "src/server.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "cors": "2.8.6",
+    "express": "5.3.0"
+  }
+}
